@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="/product/add-product" method="post" enctype="multipart/form-data">
+        <label for="name">Product Name</label>
+        <input type="text" name="name" placeholder="Product Name"><br><br>
+        <label for="price">Producr Price</label>
+        <input type="number" name="price" placeholder="Product Price"><br><br>
+        <label for="description">Product Descripton</label>
+        <textarea name="description" id=""></textarea>
+        <label for="inage">Product Image</label>
+        <input type="file" name="image" >
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
